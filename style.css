@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    padding-top: 80px;
+}
+html {
+    scroll-behavior: smooth;
+}
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00adb5;
+}
+img {
+    display: inline;
+    border-radius: 10%;
+    margin-top: 50px;
+}
+section {
+    padding: 30px;
+}
+
+article {
+    background: #f4f4f4;
+    padding: 10px;
+    margin: 10px 0;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
